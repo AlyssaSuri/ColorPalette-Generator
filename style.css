@@ -237,6 +237,36 @@ body {
   }
 }
 
+@media (max-width: 768px) {
+
+  .sphere-wrapper {
+    animation: none !important;
+    transition: none !important;
+    will-change: auto;
+  }
+
+  .sphere {
+    filter: blur(30px) !important;
+  }
+
+  .header-badge,
+  .kbd,
+  .btn-icon,
+  .card-btn,
+  .hex-strip-item,
+  .saved-panel,
+  .export-panel,
+  .toast {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .color-card,
+  .color-card.refreshing {
+    animation: none !important;
+  }
+}
+
 /* On mobile: slightly shrink spheres so they don't overwhelm small screens */
 @media (max-width: 520px) {
   .sphere-wrapper-1 {
@@ -588,7 +618,7 @@ body {
 }
 
 .color-card:hover {
-  flex: 1.6;
+  transform: scale(1.02);
   box-shadow: var(--shadow-lg);
 }
 
@@ -1420,4 +1450,21 @@ body {
     font-size: 0.92rem;
     padding: 13px 16px;
   }
+}
+
+/* Performance Optimizations */
+
+.color-card,
+.hex-strip-item,
+.saved-panel,
+.export-panel {
+  contain: layout paint;
+}
+
+.color-card,
+.btn-generate,
+.btn-icon,
+.hex-strip-item,
+.sphere-wrapper {
+  transform: translateZ(0);
 }

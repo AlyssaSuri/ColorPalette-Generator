@@ -1,22 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- SEO -->
-  <title>Color Palette Generator — Create Beautiful Color Combinations Instantly</title>
-  <meta name="description" content="Generate stunning color palettes for web design, branding, and creative projects. Lock, copy, save, and export HEX color combinations with this free online tool." />
-  <meta name="keywords" content="color palette generator, color scheme, HEX colors, web design colors, branding colors, color picker" />
+  <title>Color Palette Generator</title>
+  <meta name="description"
+    content="Generate stunning color palettes for web design, branding, and creative projects. Lock, copy, save, and export HEX color combinations with this free online tool." />
+  <meta name="keywords"
+    content="color palette generator, color scheme, HEX colors, web design colors, branding colors, color picker" />
   <meta name="author" content="Alyssa Suri" />
 
   <!-- Open Graph -->
-  <meta property="og:title"       content="Color Palette Generator" />
+  <meta property="og:title" content="Color Palette Generator" />
   <meta property="og:description" content="Generate beautiful color combinations instantly for your next project." />
-  <meta property="og:type"        content="website" />
+  <meta property="og:type" content="website" />
 
   <!-- Favicon (inline SVG data URI) -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>" />
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css" />
@@ -63,43 +67,34 @@
         Free Color Tool
       </div>
 
-      <h1 class="site-title">Color Palette Generator</h1>
-      <p class="site-subtitle">Generate beautiful color combinations instantly.</p>
+      <h1 class="site-title">Palette Flow</h1>
+      <p class="site-subtitle">Modern Color Palette Generator for Designers and Developers
+      </p>
 
       <p class="keyboard-hint">
-        Press <kbd class="kbd">Space</kbd> to generate a new palette
+        Press <kbd class="kbd">Space</kbd> to create beautiful color combinations instantly.
       </p>
     </header>
 
     <!-- ===================== CONTROLS BAR ===================== -->
     <div class="controls-bar" role="toolbar" aria-label="Palette controls">
-      <button
-        id="btn-generate"
-        class="btn-generate"
-        aria-label="Generate new color palette"
-        title="Generate New Palette (or press Space)"
-      >
+      <button id="btn-generate" class="btn-generate" aria-label="Generate new color palette"
+        title="Generate New Palette (or press Space)">
         <!-- Sparkle icon -->
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-             stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
-             aria-hidden="true">
-          <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path
+            d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
         </svg>
         Generate New Palette
       </button>
 
       <!-- Save current palette -->
-      <button
-        id="btn-save"
-        class="btn-icon"
-        aria-label="Save current palette"
-        title="Save palette"
-      >
+      <button id="btn-save" class="btn-icon" aria-label="Save current palette" title="Save palette">
         <!-- Bookmark icon -->
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-             stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
-             aria-hidden="true">
-          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
         </svg>
       </button>
     </div>
@@ -122,22 +117,13 @@
       </div>
 
       <!-- Color Cards Grid -->
-      <div
-        id="palette-grid"
-        class="palette-grid"
-        role="list"
-        aria-label="Color palette cards"
-      >
+      <div id="palette-grid" class="palette-grid" role="list" aria-label="Color palette cards">
         <!-- Cards injected by JS -->
       </div>
     </main>
 
     <!-- ===================== HEX STRIP ===================== -->
-    <section
-      id="hex-strip"
-      class="hex-strip"
-      aria-label="Quick copy HEX codes"
-    >
+    <section id="hex-strip" class="hex-strip" aria-label="Quick copy HEX codes">
       <!-- Injected by JS -->
     </section>
 
@@ -154,9 +140,9 @@
           <!-- Injected by JS -->
         </div>
         <button id="btn-save-panel" class="btn-save-palette" aria-label="Save current palette to list">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
           </svg>
           Save Current Palette
         </button>
@@ -194,20 +180,11 @@
     <footer class="site-footer" role="contentinfo">
       <div class="footer-inner">
         <p class="footer-name">Alyssa Suri</p>
-        <a
-          href="mailto:alyssasuri2007@gmail.com"
-          class="footer-email"
-          aria-label="Email Alyssa Suri"
-        >alyssasuri2007@gmail.com</a>
+        <a href="mailto:alyssasuri2007@gmail.com" class="footer-email"
+          aria-label="Email Alyssa Suri">alyssasuri2007@gmail.com</a>
 
-        <a
-          href="https://digitalheroesco.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-dh"
-          id="btn-digital-heroes"
-          aria-label="Visit Digital Heroes Co website"
-        >
+        <a href="https://digitalheroesco.com" target="_blank" rel="noopener noreferrer" class="btn-dh"
+          id="btn-digital-heroes" aria-label="Visit Digital Heroes Co website">
           🦸 Built for Digital Heroes
         </a>
 
@@ -240,14 +217,14 @@
 
       const wrappers = document.querySelectorAll('.sphere-wrapper');
       // Depth factors: bigger = more movement (sphere 3 moves least — it's huge)
-      const depths   = [0.022, 0.032, 0.010, 0.028];
+      const depths = [0.022, 0.032, 0.010, 0.028];
 
       // Centre of viewport
-      let cx = window.innerWidth  / 2;
+      let cx = window.innerWidth / 2;
       let cy = window.innerHeight / 2;
 
       window.addEventListener('resize', () => {
-        cx = window.innerWidth  / 2;
+        cx = window.innerWidth / 2;
         cy = window.innerHeight / 2;
       }, { passive: true });
 
@@ -270,7 +247,7 @@
 
       function applyParallax() {
         wrappers.forEach((el, i) => {
-          const d  = depths[i];
+          const d = depths[i];
           const tx = (mouseX * d).toFixed(2);
           const ty = (mouseY * d).toFixed(2);
           // Use CSS custom properties on the wrapper so the keyframe animation
@@ -284,4 +261,5 @@
   </script>
 
 </body>
+
 </html>
